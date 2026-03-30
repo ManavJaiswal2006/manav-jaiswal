@@ -1,11 +1,9 @@
 "use client";
 import React, { useState } from 'react';
 import { GoArrowUpRight } from 'react-icons/go';
-import { ModalBody, ModalTrigger } from './AnimatedModal';
+import { ModalTrigger } from './AnimatedModal';
 import { MdKeyboardCommandKey } from 'react-icons/md';
-import SearchModal from './SearchModal';
 import { novaRound } from '@/lib/fonts';
-import { FaSearch } from 'react-icons/fa';
 
 // --- Types ---
 type CardNavLink = {
@@ -36,28 +34,13 @@ const Navbar: React.FC<CardNavProps> = ({
         {/* Container for alignment */}
         <div className={`relative flex flex-col items-end ${className}`}>
 
-          {/* THE NAV PILL (Search + Hamburger) */}
+          {/* THE NAV PILL (Hamburger) */}
           <div className="
             relative z-20 flex items-center gap-3 p-2 pl-3
             bg-[#0a0a0a]/90 backdrop-blur-xl border border-white/10
             shadow-lg rounded-full
             transition-all duration-300
           ">
-            {/* Search Trigger */}
-            <ModalTrigger
-              className='cursor-target
-                group px-3 py-2 rounded-full
-                bg-white/5 border border-white/5 hover:bg-white/10 hover:border-white/20
-                transition-all duration-200 cursor-pointer font-bold text-sm
-              '
-              ariaLabel='Search'
-              keyboardShortcut={true}
-              modalType='search'
-            >
-              <span className='hidden md:flex items-center gap-2'><MdKeyboardCommandKey size={14} /> K</span>
-              <FaSearch className='block md:hidden' size={14} />
-            </ModalTrigger>
-
             {/* Hamburger Button */}
             <button
               onClick={() => setIsOpen(!isOpen)}
@@ -118,9 +101,6 @@ const Navbar: React.FC<CardNavProps> = ({
         </div>
 
       </div>
-      <ModalBody modalType='search'>
-        <SearchModal />
-      </ModalBody>
     </>
   );
 };

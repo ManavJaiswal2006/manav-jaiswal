@@ -6,15 +6,15 @@ import { SiLeetcode } from 'react-icons/si';
 
 // --- Configuration ---
 const THEME = {
-  text: 'text-[#9ca3af]',
-  bg: 'bg-[#1a1a1a]',
-  tooltipBg: 'bg-[#333333]',
+  text: 'text-[#FFC72C]',
+  bg: 'bg-[#00328C]',
+  tooltipBg: 'bg-[#A50044]',
   levels: [
-    'bg-[#2d2d2d]',
-    'bg-[#0e4429]',
-    'bg-[#006d32]',
-    'bg-[#26a641]',
-    'bg-[#39d353]',
+    'bg-[#001122]',
+    'bg-[#002244]',
+    'bg-[#00328C]',
+    'bg-[#A50044]',
+    'bg-[#FFC72C]',
   ],
 };
 

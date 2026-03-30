@@ -89,7 +89,7 @@ const SortingOverlay = ({ onClose }: { onClose: (house: string) => void }) => {
 
 const HeroImageText = () => {
   const { isContactModalOpen } = useModal();
-  const [currentTheme, setCurrentTheme] = useState<HouseTheme>(THEMES.DEFAULT);
+  const [currentTheme, setCurrentTheme] = useState<HouseTheme>(THEMES.BARCA);
   const [isSorting, setIsSorting] = useState(false);
 
   const containerRef = useRef<HTMLDivElement>(null);

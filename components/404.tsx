@@ -71,7 +71,7 @@ const NotFoundPage = () => {
           </button>
           
           <Link href="/" className="w-full md:w-auto">
-            <button className="w-full px-8 py-3 rounded-full bg-orange-500 hover:bg-orange-600 text-black font-bold font-mono text-xs uppercase tracking-wider transition-colors">
+            <button className="w-full px-8 py-3 rounded-full bg-[#A50044] hover:bg-[#A50044]/80 text-white font-bold font-mono text-xs uppercase tracking-wider transition-colors">
                Return to Base
             </button>
           </Link>

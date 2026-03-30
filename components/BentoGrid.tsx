@@ -114,7 +114,7 @@ const TiltCard = ({ children, className }: { children: React.ReactNode; classNam
 
 
 const SkillBadge = ({ label, Icon }: { label: string; Icon: any }) => (
-  <div className="group flex flex-col items-center justify-center gap-2 rounded-xl border border-white/5 bg-white/2 p-4 transition-all duration-300 hover:text-yellow-500 hover:-translate-y-1 hover:border-white/10 hover:bg-white/5 hover:shadow-[0_0_20px_rgba(255,255,255,0.05)]">
+  <div className="group flex flex-col items-center justify-center gap-2 rounded-xl border border-white/5 bg-white/2 p-4 transition-all duration-300 hover:text-[#FFC72C] hover:-translate-y-1 hover:border-white/10 hover:bg-white/5 hover:shadow-[0_0_20px_rgba(255,255,255,0.05)]">
     <Icon className={"h-8 w-8 transition-all duration-300 group-hover:scale-110 "} />
     <span className="text-[10px] font-medium text-neutral-500 uppercase tracking-wider group-hover:text-white transition-colors">{label}</span>
   </div>
@@ -147,7 +147,7 @@ export default function MagicBento() {
           <CardSpotlight className="h-full flex flex-col p-6 bg-neutral-900/50">
             <div className="flex items-center justify-between mb-6">
               <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#00328C]/10 border border-[#00328C]/20 text-[#FFC72C]">
                   <FaLaptopCode className="h-5 w-5" />
                 </div>
                 <h3 className="text-lg font-semibold text-white">Frontend Technologies</h3>
@@ -168,7 +168,7 @@ export default function MagicBento() {
           <CardSpotlight className="h-full flex flex-col p-6 bg-transparent">
             <div className="flex items-center justify-between mb-6">
               <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#00328C]/10 border border-[#00328C]/20 text-[#FFC72C]">
                   <HiServer className="h-5 w-5" />
                 </div>
                 <h3 className="text-lg font-semibold text-white">Backend Technologies</h3>
@@ -188,7 +188,7 @@ export default function MagicBento() {
           <CardSpotlight className="h-full flex flex-col p-6 bg-neutral-900/50">
             <div className="flex items-center justify-between mb-6">
               <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#00328C]/10 border border-[#00328C]/20 text-[#FFC72C]">
                   <FaDatabase className="h-5 w-5" />
                 </div>
                 <h3 className="text-lg font-semibold text-white">Databases</h3>
@@ -240,7 +240,7 @@ export default function MagicBento() {
           <CardSpotlight className="h-full flex flex-col p-6 bg-neutral-900/50">
             <div className="flex items-center justify-between mb-6">
               <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#00328C]/10 border border-[#00328C]/20 text-[#FFC72C]">
                   <BsAlphabetUppercase className="h-5 w-5" />
                 </div>
                 <h3 className="text-lg font-semibold text-white">Languages</h3>
@@ -260,7 +260,7 @@ export default function MagicBento() {
           <CardSpotlight className="h-full flex flex-col p-6 bg-neutral-900/50">
             <div className="flex items-center justify-between mb-6">
               <div className="flex items-center gap-3">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#00328C]/10 border border-[#00328C]/20 text-[#FFC72C]">
                   <IoIosCloudDone className="h-5 w-5" />
                 </div>
                 <h3 className="text-lg font-semibold text-white">Services</h3>
@@ -280,7 +280,7 @@ export default function MagicBento() {
         <div className='col-span-1 md:col-span-2 row-span-1'><CardSpotlight className="h-full flex flex-col p-6 bg-neutral-900/50">
           <div className="flex items-center justify-between mb-6">
             <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-400">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#00328C]/10 border border-[#00328C]/20 text-[#FFC72C]">
                 <FaGears className="h-5 w-5" />
               </div>
               <h3 className="text-lg font-semibold text-white">Other Skills</h3>

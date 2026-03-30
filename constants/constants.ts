@@ -22,37 +22,37 @@ export const GithubPortfolioLink = "https://github.com/codespec01/portfolio"
 
 // Metadata for dynamic titles and descriptions
 export const homeMetadata = {
-  title: "Aviral Gaur | Developer, Freelancer & Engineer",
+  title: "Manav Jaiswal | Developer, Freelancer & Engineer",
   description:
-    "Aviral Gaur's portfolio showcasing web development projects, freelance work, and engineering expertise. Explore my skills, experience, and services.",
+    "Manav Jaiswal's portfolio showcasing web development projects, freelance work, and engineering expertise. Explore my skills, experience, and services.",
 };
 
 export const aboutMetadata = {
-  title: "About | Aviral Gaur",
+  title: "About | Manav Jaiswal",
   description:
-    "Learn more about Aviral Gaur, his background, skills, and journey as a developer, freelancer, and engineer.",
+    "Learn more about Manav Jaiswal, his background, skills, and journey as a developer, freelancer, and engineer.",
 };
 
 export const othersMetadata = {
-  title: "Others | Aviral Gaur",
+  title: "Others | Manav Jaiswal",
   description:
-    "Discover additional projects, interests, and miscellaneous work by Aviral Gaur.",
+    "Discover additional projects, interests, and miscellaneous work by Manav Jaiswal.",
 };
 
 export const journeyMetadata = {
-  title: "Journey to this Website | Aviral Gaur",
+  title: "Journey to this Website | Manav Jaiswal",
   description:
-    "Discover additional projects, interests, and miscellaneous work by Aviral Gaur.",
+    "Discover additional projects, interests, and miscellaneous work by Manav Jaiswal.",
 };
 
 export const projectsMetadata = {
-  title: "Projects | Aviral Gaur",
+  title: "Projects | Manav Jaiswal",
   description:
-    "Explore a collection of web development projects, freelance work, and engineering solutions by Aviral Gaur.",
+    "Explore a collection of web development projects, freelance work, and engineering solutions by Manav Jaiswal.",
 };
 
 export const notFoundMetadata = {
-  title: "Not Found | Aviral Gaur",
+  title: "Not Found | Manav Jaiswal",
   description:
     "The page you are looking for does not exist. Explore other sections of portfolio.",
 };
@@ -84,7 +84,7 @@ export const navbarItems = [
   {
     label: "About",
     bgColor: "hsl(271,100%,20%)",
-    textColor: "#FFE380",
+    textColor: "#FFC72C",
     links: [
       { label: "Home", href: "/", ariaLabel: "Home" },
       { label: "About Me", href: "/about", ariaLabel: "About Me" },
@@ -94,7 +94,7 @@ export const navbarItems = [
   {
     label: "Others",
     bgColor: "hsl(271,100%,30%)",
-    textColor: "#FFE380",
+    textColor: "#FFC72C",
     links: [
       {
         label: "Journey to the Website",
@@ -111,7 +111,7 @@ export const navbarItems = [
   }, {
     label: "Socials",
     bgColor: "hsl(271,100%,35%)",
-    textColor: "#FFE380",
+    textColor: "#FFC72C",
     links: [
       {
         label: "Email",
@@ -346,6 +346,15 @@ export type HouseTheme = {
 };
 
 export const THEMES: Record<string, HouseTheme> = {
+  BARCA: {
+    name: "BARCA",
+    hex: "#A50044",
+    primary: "from-[#00328C] via-[#A50044] to-[#FFC72C]",
+    secondary: "text-[#FFC72C] border-[#FFC72C]/40 bg-[#00328C]/40",
+    particleColor: "0, 50, 140",
+    bgGradient: "from-[#00328C]/70 via-[#A50044]/40 to-transparent",
+    stroke: "rgba(255, 199, 44, 0.95)",
+  },
   DEFAULT: {
     name: "DEFAULT",
     hex: "#ffffff",
